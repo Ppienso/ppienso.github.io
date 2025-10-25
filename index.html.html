@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>IPPedition&code — Éditeur Word+</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lucide@0.257.0/dist/lucide.min.js"></script>
+  <script src="https://unpkg.com/docx@7.3.0/build/index.umd.js"></script>
+</head>
+<body>
+  <div class="container">
+    <!-- toolbar & editor HTML (comme précédemment) -->
+    <div class="top">
+      <div class="brand">IPPedition&code</div>
+      <div class="toolbar-wrap">
+        <!-- toolbar boutons et selects -->
+      </div>
+    </div>
+
+    <div class="editor-stage">
+      <div class="page-area">
+        <div id="pageViewport" class="page-viewport">
+          <div contenteditable="true" id="docHeader" class="doc-header">En-tête du document</div>
+          <div id="page" class="page">
+            <div id="editor" class="editor" contenteditable="true" spellcheck="true">
+              <h2 style="margin-top:0">Nouveau document</h2>
+              <p>IPPedition&code — Éditeur avancé.</p>
+            </div>
+          </div>
+          <div contenteditable="true" id="docFooter" class="doc-footer">
+            <div id="footerLeft">Pied de page</div>
+            <div id="footerRight">Page <span id="pageNumber">1</span></div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="side">
+        <!-- templates, thèmes, zoom et actions -->
+      </aside>
+    </div>
+  </div>
+
+  <div id="notif" class="notif">Notification</div>
+  <script src="script.js"></script>
+</body>
+</html>
